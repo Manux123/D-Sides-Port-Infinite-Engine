@@ -1,318 +1,322 @@
 {
-    "meta": {
-        "isPlayer": true
-    },
-    "gameplay": {
-        "position": [
-            -50,
-            -100
-        ],
-        "cameraOffset": [
-            -515,
-            -280
-        ],
-        "death": {
-            "character": "bf-death",
-            "sound": "default/fnf_loss_sfx",
-            "music": "default/gameOver",
-            "endSound": "default/gameOverEnd"
-        },
-        "idleAfterSing": true,
-		"singTime": 0.6
-    },
-    "render": {
-        "layers": [
-            {
-                "name": "char",
-                "path": "bf/BF_assets",
-                "position": [
-                    0,
-                    0
-                ],
-                "scale": [
-                    1,
-                    1
-                ],
-                "alpha": 1.0,
-                "visible": true,
-                "flipX": false,
-                "flipY": false,
-                "antialiasing": true,
-                "anims": [
-                    {
-                        "offsets": [
-                            -55,
-                            -35
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singLEFT",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFLeft"
-                    },
-                    {
-                        "offsets": [
-                            0,
-                            20
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singDOWN",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFDown"
-                    },
-                    {
-                        "offsets": [
-                            35,
-                            -110
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singUP",
-                        "indices": [],
-                        "prefix": "Boyfriend/BfUp"
-                    },
-                    {
-                        "offsets": [
-                            14,
-                            -9
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singRIGHT",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFRight"
-                    },
-                    {
-                        "offsets": [
-                            33,
-                            -112
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singUPmiss",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFMissUp"
-                    },
-                    {
-                        "offsets": [
-                            13,
-                            -12
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "singRIGHTmiss",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFMissRight"
-                    },
-                    {
-                        "offsets": [
-                            -38,
-                            1
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "hey",
-                        "indices": [],
-                        "prefix": "Boyfriend/BfHey!"
-                    },
-                    {
-                        "offsets": [
-                            11,
-                            -11
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "scared",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFScared"
-                    },
-                    {
-                        "offsets": [
-                            4,
-                            0
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "idle",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFIdle"
-                    },
-                    {
-                        "offsets": [
-                            -109,
-                            16
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "sing_dodgeLEFT",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFDodgeLeft"
-                    },
-                    {
-                        "offsets": [
-                            -6,
-                            6
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "sing_dodgeDOWN",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFDodgeDown"
-                    },
-                    {
-                        "offsets": [
-                            29,
-                            -51
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "sing_dodgeUP",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFDodgeUp"
-                    },
-                    {
-                        "offsets": [
-                            -6,
-                            -4
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "sing_dodgeRIGHT",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFDodgeRight"
-                    },
-                    {
-                        "looped": false,
-                        "offsets": [
-                            1,
-                            24
-                        ],
-                        "name": "singDOWNmiss",
-                        "framerate": 24,
-                        "prefix": "Boyfriend/BFMissDown",
-                        "indices": []
-                    },
-                    {
-                        "looped": false,
-                        "offsets": [
-                            -55,
-                            -36
-                        ],
-                        "name": "singLEFTmiss",
-                        "framerate": 24,
-                        "prefix": "Boyfriend/BFMissLeft",
-                        "indices": []
-                    },
-                    {
-                        "offsets": [
-                            -30,
-                            -8
-                        ],
-                        "looped": false,
-                        "framerate": 24,
-                        "name": "smug",
-                        "indices": [],
-                        "prefix": "Boyfriend/BFSmug"
-                    },
-                    {
-                        "offsets": [
-                            -82,
-                            -29
-                        ],
-                        "indices": [],
-                        "framerate": 24,
-                        "name": "singLEFT-alt",
-                        "looped": false,
-                        "prefix": "Boyfriend/Left_Alt"
-                    },
-                    {
-                        "offsets": [
-                            44,
-                            -13
-                        ],
-                        "indices": [],
-                        "framerate": 24,
-                        "name": "singRIGHT-alt",
-                        "looped": false,
-                        "prefix": "Boyfriend/Right_Alt"
-                    },
-                    {
-                        "offsets": [
-                            39,
-                            -89
-                        ],
-                        "indices": [],
-                        "framerate": 24,
-                        "name": "singUP-alt",
-                        "looped": false,
-                        "prefix": "Boyfriend/Up_Alt"
-                    },
-                    {
-                        "offsets": [
-                            21,
-                            -13
-                        ],
-                        "indices": [],
-                        "framerate": 24,
-                        "name": "singDOWN-alt",
-                        "looped": false,
-                        "prefix": "Boyfriend/Down_Alt"
-                    },
-                    {
-                        "offsets": [
-                            -24,
-                            -35
-                        ],
-                        "indices": [],
-                        "framerate": 24,
-                        "name": "spaghetti",
-                        "looped": false,
-                        "prefix": "Boyfriend/GetUp"
-                    }
-                ]
-            }
-        ]
-    },
-    "icon": {
-        "healthBarColor": "#E455D8",
-        "props": {
-            "name": "bf-icon",
-            "path": "bf",
-            "flipX": false,
-            "frameScale": [
-                150,
-                150
-            ],
-            "firstAnim": "normal",
-            "anims": [
-                {
-                    "name": "losing",
-                    "indices": [
-                        1
-                    ],
-                    "offsets": [
-                        0,
-                        0
-                    ],
-                    "framerate": 24,
-                    "looped": false
-                },
-                {
-                    "name": "normal",
-                    "indices": [
-                        0
-                    ],
-                    "offsets": [
-                        0,
-                        0
-                    ],
-                    "framerate": 24,
-                    "looped": false
-                }
-            ]
-        },
-        "bumpInBeats": true,
-        "stepTempo": 2
-    }
+	"icon": {
+		"props": {
+			"position": [
+				0,
+				0
+			],
+			"firstAnim": "normal",
+			"anims": [
+				{
+					"offsets": [
+						0,
+						0
+					],
+					"looped": false,
+					"name": "losing",
+					"framerate": 24,
+					"indices": [
+						1
+					]
+				},
+				{
+					"offsets": [
+						0,
+						0
+					],
+					"looped": false,
+					"name": "normal",
+					"framerate": 24,
+					"indices": [
+						0
+					]
+				}
+			],
+			"flipX": false,
+			"name": "bf-icon",
+			"path": "bf",
+			"frameScale": [
+				150,
+				150
+			]
+		},
+		"healthBarColor": "#E455D8",
+		"bumpInBeats": true,
+		"stepTempo": 2
+	},
+	"meta": {
+		"isPlayer": true
+	},
+	"render": {
+		"layers": [
+			{
+				"anims": [
+					{
+						"offsets": [
+							-55,
+							-35
+						],
+						"prefix": "Boyfriend/BFLeft",
+						"name": "singLEFT",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							0,
+							20
+						],
+						"prefix": "Boyfriend/BFDown",
+						"name": "singDOWN",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							35,
+							-110
+						],
+						"prefix": "Boyfriend/BfUp",
+						"name": "singUP",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							14,
+							-9
+						],
+						"prefix": "Boyfriend/BFRight",
+						"name": "singRIGHT",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							33,
+							-112
+						],
+						"prefix": "Boyfriend/BFMissUp",
+						"name": "singUPmiss",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							13,
+							-12
+						],
+						"prefix": "Boyfriend/BFMissRight",
+						"name": "singRIGHTmiss",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-38,
+							1
+						],
+						"prefix": "Boyfriend/BfHey!",
+						"name": "hey",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							11,
+							-11
+						],
+						"prefix": "Boyfriend/BFScared",
+						"name": "scared",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							4,
+							0
+						],
+						"prefix": "Boyfriend/BFIdle",
+						"name": "idle",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-109,
+							16
+						],
+						"prefix": "Boyfriend/BFDodgeLeft",
+						"name": "sing_dodgeLEFT",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-6,
+							6
+						],
+						"prefix": "Boyfriend/BFDodgeDown",
+						"name": "sing_dodgeDOWN",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							29,
+							-51
+						],
+						"prefix": "Boyfriend/BFDodgeUp",
+						"name": "sing_dodgeUP",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-6,
+							-4
+						],
+						"prefix": "Boyfriend/BFDodgeRight",
+						"name": "sing_dodgeRIGHT",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							1,
+							24
+						],
+						"prefix": "Boyfriend/BFMissDown",
+						"name": "singDOWNmiss",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-55,
+							-36
+						],
+						"prefix": "Boyfriend/BFMissLeft",
+						"name": "singLEFTmiss",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-30,
+							-8
+						],
+						"prefix": "Boyfriend/BFSmug",
+						"name": "smug",
+						"looped": false,
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-82,
+							-29
+						],
+						"prefix": "Boyfriend/Left_Alt",
+						"looped": false,
+						"name": "singLEFT-alt",
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							44,
+							-13
+						],
+						"prefix": "Boyfriend/Right_Alt",
+						"looped": false,
+						"name": "singRIGHT-alt",
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							39,
+							-89
+						],
+						"prefix": "Boyfriend/Up_Alt",
+						"looped": false,
+						"name": "singUP-alt",
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							21,
+							-13
+						],
+						"prefix": "Boyfriend/Down_Alt",
+						"looped": false,
+						"name": "singDOWN-alt",
+						"framerate": 24,
+						"indices": []
+					},
+					{
+						"offsets": [
+							-24,
+							-35
+						],
+						"prefix": "Boyfriend/GetUp",
+						"looped": false,
+						"name": "spaghetti",
+						"framerate": 24,
+						"indices": []
+					}
+				],
+				"visible": true,
+				"antialiasing": true,
+				"path": "bf/BF_assets",
+				"position": [
+					0,
+					0
+				],
+				"scale": [
+					1,
+					1
+				],
+				"name": "char",
+				"flipX": false,
+				"flipY": false,
+				"alpha": 1
+			}
+		]
+	},
+	"gameplay": {
+		"cameraOffset": [
+			-515,
+			-280
+		],
+		"position": [
+			-50,
+			-100
+		],
+		"singTime": 0.6,
+		"death": {
+			"endSound": "default/gameOverEnd",
+			"music": "default/gameOver",
+			"character": "bf-death",
+			"sound": "default/fnf_loss_sfx"
+		},
+		"idleAfterSing": true
+	}
 }

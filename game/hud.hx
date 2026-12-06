@@ -30,17 +30,11 @@ function comboConfigPos(value:Bool) {
 	}
 }
 
-var intendedScore:Float = 0;
-
-function onUpdateScore(elapsed:Float) {
-	intendedScore = FlxMath.lerp(intendedScore, PlayStateConfig.score, FlxMath.bound(elapsed * 16, 0, 1));
-
-	var displayScore:String = InfiniteUtil.formatNumber(Math.round(intendedScore));
-
+function onUpdateScore(songScore:String, elapsed:Float) {
 	if (SaveData.data.botplay)
 		scoreText.text = 'BOTPLAY';
 	else
-		scoreText.text = 'Score: $displayScore • Misses: ${PlayStateConfig.misses}';
+		scoreText.text = 'Score: $songScore • Misses: ${PlayStateConfig.misses}';
 
 	return true;
 }
