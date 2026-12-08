@@ -1,0 +1,51 @@
+{
+    "nameSkin": "pack1",
+    "id": [
+        "zeph1",
+        "zeph2",
+        "zeph3",
+        "carol1",
+        "carol2",
+        "carol3",
+        "cablecrow",
+        "dude",
+        "jack",
+        "lila1",
+        "lila2",
+        "lila3",
+        "tricky1",
+        "tricky2",
+        "tricky3",
+        "zardy1",
+        "zardy2",
+        "zardy3",
+        "zeph1",
+        "zeph2",
+        "zeph3",
+        "zeus1",
+        "zeus2",
+        "zeus3",
+        "whitty1",
+        "whitty2",
+        "whitty3",
+        "virtual1",
+        "virtual2",
+        "virtual3",
+        "rattler",
+        "tenma",
+        "ved"
+    ],
+    "sounds": {
+        "folder": "pack1",
+        "names": [
+            "keyClick1",
+            "keyClick2",
+            "keyClick3",
+            "keyClick4",
+            "keyClick5",
+            "keyClick7",
+            "keyClick8",
+            "keyClick9"
+        ]
+    }
+}

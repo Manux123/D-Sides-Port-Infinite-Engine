@@ -1,7 +1,6 @@
-import utils.InfiniteUtil;
 import flixel.util.FlxStringUtil;
 import flixel.text.FlxTextBorderStyle;
-import game.PlayStateConfig;
+import funkinIE.game.PlayStateConfig;
 
 function postCreate() {
 	scoreText.text = "Score: 0 • Misses: 0";
@@ -20,13 +19,43 @@ function postApplyDownscroll(newDownscroll:Bool) {
 	comboConfigPos(newDownscroll);
 }
 
+function onPopUpAnimCancel(sprite:FunkinSprite, ?isRating:Bool = true) {
+	sprite.alpha = 1;
+
+	FlxTween.cancelTweensOf(sprite.scale);
+
+	var sx = sprite.scale.x * 1.15;
+	var sy = sprite.scale.y * 1.15;
+
+	FlxTween.tween(sprite.scale, {x: sx, y: sy}, 0.07, {
+		ease: FlxEase.quadOut,
+		onComplete: function(_) {
+			if (sprite == null || !sprite.alive || !sprite.exists || sprite.scale == null)
+				return;
+			FlxTween.tween(sprite.scale, {x: sprite.scale.x / 1.15, y: sprite.scale.y / 1.15}, 0.10, {
+				ease: FlxEase.quadIn
+			});
+		}
+	});
+
+	FlxTween.tween(sprite, {alpha: 0}, 0.20, {
+		startDelay: 0.45,
+		ease: FlxEase.quadIn,
+		onComplete: function(_) {
+			sprite.kill();
+		}
+	});
+
+	return true;
+}
+
 function comboConfigPos(value:Bool) {
 	if (value) {
 		combo.x = FlxG.width * 0.85;
 		combo.y = FlxG.height * 0.2;
 	} else {
-		combo.x = FlxG.width * 0.15;
-		combo.y = FlxG.height * 0.8;
+		combo.x = FlxG.width * 0.16;
+		combo.y = FlxG.height * 0.85;
 	}
 }
 
