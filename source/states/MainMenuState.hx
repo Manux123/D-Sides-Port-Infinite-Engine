@@ -37,7 +37,7 @@ class MainMenuState extends ScriptState {
 	override public function create() {
 		super.create();
 
-		MasterAudio.playMenu(Paths.getPath('menus/freakyMenu/freakyMenu', 'music'), 0.6, 102);
+		MasterAudio.playMusic(Paths.music('menus/freakyMenu/freakyMenu', 'music'), 0.5, 102, true);
 
 		#if DISCORD_ALLOWED
 		core.api.DiscordAPI.instance.setPresence({
@@ -47,33 +47,33 @@ class MainMenuState extends ScriptState {
 		});
 		#end
 
-		bg = new FunkinSprite(0, 0, true).loadGraphic(Paths.getPath('menus/main/BGMenuDrawing', 'image'));
+		bg = new FunkinSprite(0, 0, true).loadGraphic(Paths.image('menus/main/BGMenuDrawing'));
 		bg.blend = BlendMode.DARKEN;
 		add(bg);
 
-		bgF = new FunkinSprite(0, 0, true).loadGraphic(Paths.getPath('menus/freeplay/bg', 'image'));
+		bgF = new FunkinSprite(0, 0, true).loadGraphic(Paths.image('menus/freeplay/bg'));
 		bgF.x -= 1280;
 		add(bgF);
 
-		bgcut = new FunkinSprite(0, 0, true).loadGraphic(Paths.getPath('menus/freeplay/bgcut', 'image'));
+		bgcut = new FunkinSprite(0, 0, true).loadGraphic(Paths.image('menus/freeplay/bgcut'));
 		bgcut.x += 960;
 		add(bgcut);
 
-		sq = new FunkinSprite(500, 0, true).loadGraphic(Paths.getPath('menus/main/Squares', 'image'));
+		sq = new FunkinSprite(500, 0, true).loadGraphic(Paths.image('menus/main/Squares'));
 		sq.scale.set(1.3, 1);
 		sq.alpha = 0.8;
 		add(sq);
 
-		logo = new FunkinSprite(650, 100, true).loadGraphic(Paths.getPath('menus/main/PinkLogo', 'image'));
+		logo = new FunkinSprite(650, 100, true).loadGraphic(Paths.image('menus/main/PinkLogo'));
 		logo.blend = BlendMode.HARDLIGHT;
 		logo.alpha = 0.3;
 		add(logo);
 
-		cd1 = new FunkinSprite(500, 570, true).loadGraphic(Paths.getPath('menus/main/disc', 'image'));
+		cd1 = new FunkinSprite(500, 570, true).loadGraphic(Paths.image('menus/main/disc'));
 		add(cd1);
-		cd2 = new FunkinSprite(1150, -100, true).loadGraphic(Paths.getPath('menus/main/disc', 'image'));
+		cd2 = new FunkinSprite(1150, -100, true).loadGraphic(Paths.image('menus/main/disc'));
 		add(cd2);
-		bar = new FunkinSprite(0, -45, true).loadGraphic(Paths.getPath('menus/main/bar', 'image'));
+		bar = new FunkinSprite(0, -45, true).loadGraphic(Paths.image('menus/main/bar'));
 		add(bar);
 
 		var black2 = new FunkinSprite(0, 0, true).makeGraphic(1280, 720, FlxColor.PURPLE);
@@ -81,7 +81,7 @@ class MainMenuState extends ScriptState {
 		black2.blend = BlendMode.SOFTLIGHT;
 		add(black2);
 
-		overlay = new FunkinSprite(-5, 0, true).loadGraphic(Paths.getPath('menus/main/BlackOverlay', 'image'));
+		overlay = new FunkinSprite(-5, 0, true).loadGraphic(Paths.image('menus/main/BlackOverlay'));
 		add(overlay);
 
 		chars = new FlxTypedGroup();
@@ -97,7 +97,7 @@ class MainMenuState extends ScriptState {
 			var option = menuOptions[i];
 
 			var button = new FunkinSprite(0, 0, true);
-			button.frames = Paths.getPath('menus/main/menu buttons', 'animated');
+			button.frames = Paths.animated('menus/main/menu buttons');
 			button.animation.addByPrefix('idle', option + ' basic', 24, true);
 			button.animation.addByPrefix('selected', option + ' white', 24, true);
 			button.animation.play('idle');
@@ -108,7 +108,7 @@ class MainMenuState extends ScriptState {
 			buttons.add(button);
 
 			var char = new FunkinSprite(0, 0, true);
-			char.frames = Paths.getPath('menus/main/menu chars', 'animated');
+			char.frames = Paths.animated('menus/main/menu chars');
 			char.animation.addByPrefix('idle', option + ' idle', 12, true);
 			char.animation.addByPrefix('select', option + ' confirm', 24, false);
 			char.animation.play('idle');
@@ -122,14 +122,14 @@ class MainMenuState extends ScriptState {
 		}
 
 		var game:FlxText = new FlxText(FlxG.width * 0.01, FlxG.height * 0.95, FlxG.width, 'Infinite Engine v' + EngineData.version);
-		game.setFormat(Paths.getPath('Funkin.otf', 'font'), 24, 0xFFFFFFFF, "left");
+		game.setFormat(Paths.font('Funkin.otf'), 24, 0xFFFFFFFF, "left");
 		game.setBorderStyle(FlxTextBorderStyle.OUTLINE, 0xFF000000, 2, 1);
 		game.antialiasing = SaveData.data.antialiasing;
 		game.scrollFactor.set(0, 0);
 		add(game);
 
 		var modsText:FlxText = new FlxText(FlxG.width * 0.01, FlxG.height * 0.91, FlxG.width, 'Press Tab - Mods Menu');
-		modsText.setFormat(Paths.getPath('Funkin.otf', 'font'), 24, 0xFFFFFFFF, "left");
+		modsText.setFormat(Paths.font('Funkin.otf'), 24, 0xFFFFFFFF, "left");
 		modsText.setBorderStyle(FlxTextBorderStyle.OUTLINE, 0xFF000000, 2, 1);
 		modsText.antialiasing = SaveData.data.antialiasing;
 		modsText.scrollFactor.set(0, 0);
@@ -172,7 +172,7 @@ class MainMenuState extends ScriptState {
 			MusicBeatState.switchState(() -> new modding.editors.DebugMenu());
 
 		if (accept) {
-			FlxG.sound.play(Paths.getPath('menus/confirmMenu', 'sound'));
+			FlxG.sound.play(Paths.sound('menus/confirmMenu'));
 			if (SaveData.data.flashingLights)
 				FlxG.camera.flash(0xFFFFFFFF, 0.4);
 			acceptOption = true;
@@ -220,7 +220,7 @@ class MainMenuState extends ScriptState {
 			curSelected = 0;
 
 		if (changeAmount != 0)
-			FlxG.sound.play(Paths.getPath('menus/scrollMenu', 'sound'));
+			FlxG.sound.play(Paths.sound('menus/scrollMenu'));
 
 		for (button in buttons.members) {
 			if (button.ID == curSelected) {

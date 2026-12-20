@@ -4,13 +4,12 @@ import funkinIE.game.PlayStateConfig;
 
 function postCreate() {
 	scoreText.text = "Score: 0 • Misses: 0";
-	scoreText.setFormat(Paths.getPath('tomo.otf', 'font'), 24, 0xFFFFFFFF, "center");
+	scoreText.setFormat(Paths.font('tomo.otf'), 24, 0xFFFFFFFF, "center");
 	scoreText.setBorderStyle(FlxTextBorderStyle.OUTLINE, 0xFF000000, 3, 1);
 
 	healthBarBG.y -= 10.5;
 	healthBarBG.x -= 6;
-	combo.numberOffsetX = 50;
-	combo.numberOffsetY = 20;
+	combo.offsets = [50, 20];
 	comboConfigPos(SaveData.data.downscroll);
 }
 

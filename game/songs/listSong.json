@@ -5,21 +5,24 @@
             "bpm": 124,
             "icon": "gf",
             "artist": "Xyy",
-            "album": "expansion1"
+            "album": "expansion1",
+            "stickerPack": "pack1"
 		},
 		{
 			"song": "Fresh",
             "bpm": 91,
             "icon": "dad",
             "artist": "Kiwiquest",
-            "album": "expansion1"
+            "album": "expansion1",
+            "stickerPack": "pack1"
 		},
 		{
 			"song": "Try-Harder",
             "bpm": 103,
             "icon": "mighty",
             "artist": "theWAHbox, Kiwiquest, ft. Cloverderus & Wrathstetic",
-            "album": "expansion1"
+            "album": "expansion1",
+            "stickerPack": "extras"
 		}
 	]
 }
