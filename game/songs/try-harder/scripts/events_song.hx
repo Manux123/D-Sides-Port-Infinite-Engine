@@ -30,12 +30,12 @@ function postCreate() {
 	scoreText.alpha = 0;
 
 	bg = new FunkinSprite(0, 0, true);
-	bg.loadGraphic(Paths.getPath("game/stages/try-harder/Transition", 'image'));
+	bg.loadGraphic(Paths.image("game/stages/try-harder/Transition"));
 	bg.scrollFactor.set(0, 0);
 	bg.setGraphicSize(Std.int(bg.width * 2.0));
 	screen.push(bg);
 
-	textevil.setFormat(Paths.getPath('Sonic Advanced 2.ttf', 'font'), 40, 0xFF000000, FlxTextAlign.CENTER, FlxTextBorderStyle.OUTLINE, 0xFFFFE100);
+	textevil.setFormat(Paths.font('Sonic Advanced 2.ttf'), 40, 0xFF000000, FlxTextAlign.CENTER, FlxTextBorderStyle.OUTLINE, 0xFFFFE100);
 	textevil.borderSize = 2.5;
 	textevil.antialiasing = false;
 	textevil.scrollFactor.set(0, 0);
@@ -81,7 +81,7 @@ function postCreate() {
 	}
 
 	snowOverlay = new FunkinSprite(0, 0, true);
-	snowOverlay.loadGraphic(Paths.getPath("game/stages/try-harder/snow overlay", 'image'));
+	snowOverlay.loadGraphic(Paths.image("game/stages/try-harder/snow overlay"));
 	snowOverlay.cameras = [camOther];
 	snowOverlay.scrollFactor.set(0, 0);
 	snowOverlay.setGraphicSize(Std.int(snowOverlay.width * 1.10));
@@ -132,7 +132,7 @@ function onStepHit(step:Int) {
 			boyfriend.visible = false;
 			for (layer in boyfriend.layers)
 				layer.visible = false;
-		case 845:
+		case 846:
 			FlxTween.tween(black, {alpha: 0}, 0.5);
 			boyfriend.visible = true;
 			for (layer in boyfriend.layers)
